@@ -1,0 +1,1 @@
+![](https://github.com/Chekesh/ZasechkaServer/blob/master/photo/ER.png)
